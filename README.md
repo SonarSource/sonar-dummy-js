@@ -18,4 +18,4 @@ To verify an artifact:
 gh attestation verify <artifact-file> --repo SonarSource/sonar-dummy-js
 ```
 
-Review threads on this repository are used to test Fabrik.
+Review threads on this repository are used to test how Fabrik handles review feedback.
