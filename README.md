@@ -5,6 +5,7 @@
 [![Releasability status](https://github.com/SonarSource/sonar-dummy-js/actions/workflows/releasability.yml/badge.svg)](https://github.com/SonarSource/sonar-dummy-js/actions/workflows/releasability.yml)
 
 A sample project used for testing purposes. It is used to try Fabrik changes.
+Do not merge pull requests opened for these tests.
 
 This project uses NPM and is published to Repox and npmjs.com
 
