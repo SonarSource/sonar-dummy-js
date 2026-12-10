@@ -17,3 +17,14 @@ To verify an artifact:
 ```bash
 gh attestation verify <artifact-file> --repo SonarSource/sonar-dummy-js
 ```
+
+## Smoke tests
+
+For DV 00107, complete these checks:
+
+1. Open `README.md` and find the `Smoke tests` section.
+   Expected result: The section identifies DV 00107 and lists these checks.
+2. Inspect the pull request diff.
+   Expected result: Only `README.md` changes.
+3. Inspect the pull request status.
+   Expected result: The pull request remains a draft.
