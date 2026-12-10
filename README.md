@@ -17,3 +17,5 @@ To verify an artifact:
 ```bash
 gh attestation verify <artifact-file> --repo SonarSource/sonar-dummy-js
 ```
+
+Fabrik smoke tests use this repository. DV 00115
