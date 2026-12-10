@@ -10,15 +10,15 @@ This project uses NPM and is published to Repox and npmjs.com
 
 ## Smoke tests
 
-For DV 00123, run these checks from the repository root in order:
+For DV 00123, run these checks from the repository root in the order shown:
 
-1. **Install dependencies:** Run `npm ci --ignore-scripts`. Expect the locked
-   dependencies to install without errors.
-2. **Run tests:** Run `npm test`. Expect all Jest tests to pass and a coverage
-   report to be generated.
-3. **Check the build script:** Run `npm run build`. Expect the npm version to be
-   printed and the command to succeed. This project's build script checks the
-   npm version; it does not compile an artifact.
+| Check | Action | Expected result |
+| --- | --- | --- |
+| Install dependencies | Run `npm ci --ignore-scripts`. | The locked dependencies install without errors. |
+| Run tests | Run `npm test`. | All Jest tests pass and a coverage report is generated. |
+| Check the build script | Run `npm run build`. | The npm version is printed and the command succeeds. |
+
+This project's build script checks the npm version; it does not compile an artifact.
 
 ## Artifact Verification
 
