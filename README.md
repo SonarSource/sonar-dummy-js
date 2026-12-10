@@ -8,6 +8,17 @@ A sample project used for testing purposes
 
 This project uses NPM and is published to Repox and npmjs.com
 
+## Smoke tests
+
+For DV 00108, run these suggested checks from the repository root:
+
+1. Install dependencies with `npm ci`.
+   Expect the command to complete successfully with the locked dependencies installed.
+2. Run `npm test`.
+   Expect all Jest tests to pass and a coverage report to be generated.
+3. Run `npm run build`.
+   Expect the command to print the npm version and exit successfully.
+
 ## Artifact Verification
 
 Provenance attestations are available at: <https://github.com/SonarSource/sonar-dummy-js/attestations>
