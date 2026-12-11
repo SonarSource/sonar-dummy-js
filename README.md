@@ -22,9 +22,11 @@ gh attestation verify <artifact-file> --repo SonarSource/sonar-dummy-js
 
 For BUILD-16384 retest 5:
 
-1. Confirm that the submitted plan and its current status are visible.
-2. Reject the plan with a change request. Confirm that a revised plan appears without an extra message.
-3. Leave the checklist-style question unanswered. Confirm that the draft PR lists the recommended style as an assumption.
-4. Answer the style question. Confirm that the checklist uses the selected style and the PR removes the answered assumption while preserving other description edits.
+- [ ] Confirm that the submitted plan and its current status are visible.
+- [ ] Reject the plan with a change request. Confirm that a revised plan appears without an extra message.
+- [ ] Leave the checklist-style question unanswered. Confirm that the draft PR lists the recommended style as an
+  assumption.
+- [ ] Answer the style question. Confirm that the checklist uses the selected style and the PR removes the answered
+  assumption while preserving other description edits.
 
 Keep the PR in draft for validation only. Do not merge it.
