@@ -1,3 +1,4 @@
+/** Returns the item count, total stock value, and item with the highest unit price. */
 function summarize(items) {
   let totalValue = 0;
   let mostExpensive = null;
