@@ -24,7 +24,7 @@ function createStore() {
           !Number.isInteger(pageSize) || pageSize < 1) {
         throw new RangeError('page and pageSize must be positive integers');
       }
-      const start = (page - 1) * pageSize + (page > 1 ? 1 : 0);
+      const start = (page - 1) * pageSize;
       return Array.from(items.values())
         .slice(start, start + pageSize)
         .map(item => ({ ...item }));

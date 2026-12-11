@@ -17,3 +17,10 @@ test('quotes embedded quotes and line breaks', () => {
     { id: 'b', name: 'Two\nlines', price: 3, quantity: 2 },
   ])).toBe('id,name,price,quantity\r\na,"The ""Apple""",2,1\r\nb,"Two\nlines",3,2');
 });
+
+
+test('quotes item names containing commas', () => {
+  expect(exportCsv([
+    { id: 'a', name: 'Apple, red', price: 2, quantity: 1 },
+  ])).toBe('id,name,price,quantity\r\na,"Apple, red",2,1');
+});

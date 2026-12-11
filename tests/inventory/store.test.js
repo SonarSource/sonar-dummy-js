@@ -52,3 +52,20 @@ test.each([
 ])('rejects invalid pagination: %j', options => {
   expect(() => createStore().list(options)).toThrow(RangeError);
 });
+
+
+test('lists consecutive pages without gaps and includes the final partial page', () => {
+  const store = createStore();
+  const items = Array.from({ length: 5 }, (_, index) => ({
+    id: `item-${index}`,
+    name: `Item ${index}`,
+    price: index + 1,
+    quantity: 1,
+  }));
+  items.forEach(item => store.add(item));
+
+  expect(store.list({ page: 1, pageSize: 2 })).toEqual(items.slice(0, 2));
+  expect(store.list({ page: 2, pageSize: 2 })).toEqual(items.slice(2, 4));
+  expect(store.list({ page: 3, pageSize: 2 })).toEqual([items[4]]);
+  expect(store.list({ page: 4, pageSize: 2 })).toEqual([]);
+});
