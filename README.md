@@ -17,3 +17,9 @@ To verify an artifact:
 ```bash
 gh attestation verify <artifact-file> --repo SonarSource/sonar-dummy-js
 ```
+
+## BUILD-16384 retest 4 smoke-test checklist
+
+- Confirm that a draft PR opens while the checklist format question is unanswered.
+- Confirm that the PR description lists the assumed checklist format.
+- Answer the format question, then confirm that the checklist uses the selected format and the PR description removes the resolved assumption while preserving other edits.
