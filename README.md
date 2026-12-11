@@ -17,3 +17,5 @@ To verify an artifact:
 ```bash
 gh attestation verify <artifact-file> --repo SonarSource/sonar-dummy-js
 ```
+
+Fabrik dev completion test: AX ticket close check.
