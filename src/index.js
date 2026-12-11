@@ -8,4 +8,9 @@ function helloNpm() {
   return "hello NPM"
 }
 
+function greet(name) {
+  return `Hello, ${name}!`
+}
+
 module.exports = helloNpm
+module.exports.greet = greet
