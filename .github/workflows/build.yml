@@ -98,3 +98,5 @@ jobs:
       contents: write
     steps:
       - uses: SonarSource/ci-github-actions/promote@renovate/jfrog-cli
+        with:
+          promote-pull-request: true
